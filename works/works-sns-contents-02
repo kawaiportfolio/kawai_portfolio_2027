@@ -47,35 +47,22 @@
 
       <article class="article">
         <div class="article-inner">
-            <h2 class="article-title">学習環境提供サービスHP</h2>
-          <div class="works__block">
-            <p class="article-img mock">
-              <img src="../img/hp_mockup_01.png" alt="Learning environment provision service website">
-            </p>
-            <div class="loop-text">
-              <span class="loop-text__inner">Website creation results -</span>
-              <span class="loop-text__inner">Website creation results -</span>
-              <span class="loop-text__inner">Website creation results -</span>
-              <span class="loop-text__inner">Website creation results -</span>
-            </div>
-          </div>
+          <h2 class="article-title">SNS動画コンテンツ</h2>
+          <p class="article-img">
+            <img src="../img/img_inst_002.png" alt="Instagram post pic">
+          </p>
           <div class="article-body">
             <h3 class="article-info-title">担当</h3>
-            <p>デザイン</p>
+            <p>動画デザイン / ライティング / マーケティング</p>
             <h3 class="article-info-title">作成期間</h3>
-            <p>4日間</p>
+            <p>1投稿 約1日~2日</p>
             <h3 class="article-info-title">目的</h3>
-            <p>サービスの認知度向上と新規顧客の獲得</p>
-            <h3 class="article-info-title">ターゲット</h3>
-            <p>模擬企業経営を体験しながら、シミュレーションを通じて市場分析力、経営分析力、戦略的思考力を養いたいオフィスワーカー様</p>
+            <p>既存・新規顧客様に向けた新サービスや情報提供による顧客の獲得</p>
             <h3 class="article-info-title">デザインについて</h3>
             <p>
-              先方様ご要望の"親近感・信頼感”のイメージをもとに、親近感やサービス内容が分かりやすいようイラストを多用したすっきりとしたデザインに仕​​上げました。
+              健康や美容に関する情報を、幅広いユーザーに親しみやすく届けられるよう、パステルカラーを基調としたポップで柔らかなデザインに仕上げました。イラストや大きな文字を効果的に取り入れ、専門的な内容も視覚的に分かりやすく伝わるよう工夫しています。
             </p>
           </div>
-          <p class="article-img">
-            <img class="img_hp_size" src="../img/img_hp_001.png" alt="Learning environment provision service website">
-          </p>
           <div class="button-area_works">
             <div class="home-link">
               <a href="../index.html#works">Work一覧へ</a>
@@ -83,7 +70,6 @@
           </div>
         </div>
       </article>
-
 
       <!-- page-top -->
       <div class="page-top" id="js-page-top">
